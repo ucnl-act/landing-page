@@ -9,6 +9,7 @@ Este proyecto corresponde a una **landing page** desarrollada como parte de la *
 - Tailwind CSS v4
 - JavaScript (base para comportamiento futuro)
 - npm (manejo de dependencias)
+- Dos tazas de café
 
 ## Estructura del proyecto
 
