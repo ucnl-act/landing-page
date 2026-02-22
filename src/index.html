@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RPG - Generador de personajes</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/output.css">
+</head>
+<body> 
+  <!-- <nav> -->
+  <!--     <div> -->
+  <!--       <img src="" alt=""> -->
+  <!--     </div> -->
+  <!--     <div> -->
+  <!--       <a href=""></a> -->
+  <!--       <a href=""></a> -->
+  <!--       <a href=""></a> -->
+  <!--       <a href=""></a> -->
+  <!---->
+  <!--     </div> -->
+  <!-- </nav> -->
+  <!---->
+  <header id="inicio" class="hero-bg relative isolate text-white bg-scroll md:bg-fixed min-h-[75vh]">
+      <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/80"></div>
+      <div class="hero-noise absolute inset-0"></div>
+      <div class="relative mx-auto max-w-5xl px-6 py-24 text-center">
+        <h1 class="text-5xl md:text-7xl font-bold text-shadow-lg text-transparent bg-clip-text bg-gradient-to-r from-[#6f4b10] via-[#b08a2e] to-[#fff6d9]">RPG Forge</h1>
+        <h3 class="mt-4 text-base md:text-lg font-semibold tracking-wide text-amber-100/90 text-shadow-lg">Generador de personajes para juegos de mesa</h3>
+        <p class="mt-4 text-sm md:text-base text-amber-100/80 text-shadow-sm max-w-2xl mx-auto">Crea personajes únicos en segundos. Elige clase, define tu estilo y genera estadísticas, equipo inicial y un trasfondo listo para tu próxima campaña.</p>
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+          <button class="btn bg-gradient-to-r from-amber-950 via-amber-800 to-amber-600 text-amber-50 border border-amber-200/35 shadow-[0_12px_28px_rgba(0,0,0,0.45)] hover:-translate-y-0.5 hover:scale-[1.02] hover:from-amber-900 hover:via-amber-700 hover:to-amber-500 hover:shadow-[0_16px_34px_rgba(0,0,0,0.55)] hover:ring-2 hover:ring-amber-200/35">Generar personaje</button>
+          <button class="btn border border-slate-100/45 bg-slate-950/85 text-slate-50 shadow-[0_10px_24px_rgba(0,0,0,0.45)] hover:-translate-y-0.5 hover:scale-[1.02] hover:bg-slate-900 hover:border-amber-200/60 hover:text-amber-100 hover:shadow-[0_14px_30px_rgba(0,0,0,0.5)] hover:ring-2 hover:ring-amber-100/25">Ver ejemplos</button>
+        </div>
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3 text-xs uppercase tracking-[0.2em] text-amber-200/70">
+          <span class="rounded-full border border-amber-300/20 bg-black/30 px-3 py-1">Sin registro</span>
+          <span class="rounded-full border border-amber-300/20 bg-black/30 px-3 py-1">10 segundos</span>
+          <span class="rounded-full border border-amber-300/20 bg-black/30 px-3 py-1">Gratis</span>
+        </div>
+      </div>
+  </header>
+
+  <hero class="block bg-slate-950 text-slate-100">
+      <div class="mx-auto max-w-6xl px-6 py-16 grid gap-10 lg:grid-cols-2">
+        <div class="space-y-4">
+          <h1 class="text-4xl md:text-5xl font-extrabold text-shadow-lg">Crea personajes RPG en 10 segundos</h1>
+          <p class="text-slate-300">Elige clase, trasfondo y estilo. Obtén stats, equipo inicial y una ficha lista para descargar</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <button class="btn btn-amber h-10">Comienza ahora</button>
+          <button class="btn btn-outline-blue h-10">Lee nuestra documentación</button>
+        </div>
+      </div>
+      <div class="mx-auto max-w-6xl px-6 pb-16">
+        <div class="grid gap-6 md:grid-cols-2">
+          <card class="block rounded-xl bg-slate-900/70 border border-slate-800 p-5 shadow-lg">
+            <span class="block text-sm text-slate-300">Nombre: Ughk Rompebruma</span>
+            <span class="block text-sm text-slate-300">Clase: Guerrero</span>
+            <span class="block text-sm text-slate-300">Nivel: 6</span>
+            <span class="block text-sm text-slate-300">Stats: Fue 17 | Des 11 | Con 15 | Int 8 | Sab 10 | Car 12</span>
+            <span class="block text-sm text-slate-300">Trasfondo: Mercenario exiliado</span>
+            <span class="block text-sm text-slate-300">Equipo: Hacha rúnica, escudo de hierro negro</span>
+            <div class="mt-4 flex gap-2">
+              <button class="btn btn-emerald px-3 py-2 text-sm">Descargar</button>
+              <button class="btn btn-ghost px-3 py-2 text-sm">Regenerar</button>
+            </div>
+          </card>
+          <card class="block rounded-xl bg-slate-900/70 border border-slate-800 p-5 shadow-lg">
+            <span class="block text-sm text-slate-300">Nombre: Selene de Aramar</span>
+            <span class="block text-sm text-slate-300">Clase: Maga</span>
+            <span class="block text-sm text-slate-300">Nivel: 5</span>
+            <span class="block text-sm text-slate-300">Stats: Fue 8 | Des 14 | Con 12 | Int 18 | Sab 13 | Car 11</span>
+            <span class="block text-sm text-slate-300">Trasfondo: Erudita de la torre lunar</span>
+            <span class="block text-sm text-slate-300">Equipo: Bastón astral, grimorio de ceniza</span>
+            <div class="mt-4 flex gap-2">
+              <button class="btn btn-emerald px-3 py-2 text-sm">Descargar</button>
+              <button class="btn btn-ghost px-3 py-2 text-sm">Regenerar</button>
+            </div>
+          </card>
+        </div>
+      </div>
+  </hero>
+
+    <!-- Elemento tipo separador/across screen -->
+  <div class="bg-stone-100 text-slate-900">
+      <div class="mx-auto max-w-6xl px-6 py-16">
+        <h1 class="text-3xl md:text-4xl font-bold">¿Cómo funciona?</h1>
+        <div class="mt-8 grid gap-6 md:grid-cols-3">
+          <card class="group block rounded-xl border border-amber-200/50 bg-gradient-to-b from-white to-stone-50 p-5 shadow-[0_10px_24px_rgba(15,23,42,0.08)] transition hover:-translate-y-1 hover:shadow-[0_16px_30px_rgba(15,23,42,0.14)]">
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-amber-500 text-sm font-bold text-slate-950 shadow-sm">1</span>
+            <p class="mt-4 text-slate-800 font-semibold">Selecciona (clase + estilo)</p>
+            <p class="mt-1 text-sm text-slate-500">Define la base de tu personaje y su enfoque de juego.</p>
+          </card>
+          <card class="group block rounded-xl border border-sky-200/60 bg-gradient-to-b from-white to-sky-50/40 p-5 shadow-[0_10px_24px_rgba(15,23,42,0.08)] transition hover:-translate-y-1 hover:shadow-[0_16px_30px_rgba(15,23,42,0.14)]">
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-sky-500 text-sm font-bold text-white shadow-sm">2</span>
+            <p class="mt-4 text-slate-800 font-semibold">Genera (stats + equipo + trasfondo)</p>
+            <p class="mt-1 text-sm text-slate-500">Obtén una combinación lista para campaña en segundos.</p>
+          </card>
+          <card class="group block rounded-xl border border-emerald-200/70 bg-gradient-to-b from-white to-emerald-50/40 p-5 shadow-[0_10px_24px_rgba(15,23,42,0.08)] transition hover:-translate-y-1 hover:shadow-[0_16px_30px_rgba(15,23,42,0.14)]">
+            <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-emerald-500 text-sm font-bold text-slate-950 shadow-sm">3</span>
+            <p class="mt-4 text-slate-800 font-semibold">Exporta (PDF/JSON/Texto)</p>
+            <p class="mt-1 text-sm text-slate-500">Comparte o guarda tu personaje en el formato que prefieras.</p>
+          </card>
+        </div>
+      </div>
+  </div>
+
+  <div class="bg-slate-950 text-slate-100">
+      <div class="mx-auto max-w-6xl px-6 py-16 grid gap-4 md:grid-cols-3">
+        <div class="group rounded-xl border border-amber-300/30 bg-gradient-to-b from-slate-900 to-slate-950 p-5 shadow-[0_10px_24px_rgba(0,0,0,0.35)] transition hover:-translate-y-1 hover:border-amber-200/50 hover:shadow-[0_16px_34px_rgba(0,0,0,0.45)]">
+          <p class="font-semibold text-amber-100">Stats balanceados (o "modo caótico")</p>
+          <p class="mt-1 text-sm text-slate-400">Elige entre consistencia táctica o resultados impredecibles.</p>
+        </div>
+        <div class="group rounded-xl border border-sky-300/30 bg-gradient-to-b from-slate-900 to-slate-950 p-5 shadow-[0_10px_24px_rgba(0,0,0,0.35)] transition hover:-translate-y-1 hover:border-sky-200/50 hover:shadow-[0_16px_34px_rgba(0,0,0,0.45)]">
+          <p class="font-semibold text-sky-100">Trasfondo y loot automático</p>
+          <p class="mt-1 text-sm text-slate-400">Contexto narrativo y recompensa inicial en una sola pasada.</p>
+        </div>
+        <div class="group rounded-xl border border-emerald-300/30 bg-gradient-to-b from-slate-900 to-slate-950 p-5 shadow-[0_10px_24px_rgba(0,0,0,0.35)] transition hover:-translate-y-1 hover:border-emerald-200/50 hover:shadow-[0_16px_34px_rgba(0,0,0,0.45)]">
+          <p class="font-semibold text-emerald-100">Equipo inicial por clase</p>
+          <p class="mt-1 text-sm text-slate-400">Inventario coherente con el rol y estilo de combate elegido.</p>
+        </div>
+        <div class="group rounded-xl border border-violet-300/30 bg-gradient-to-b from-slate-900 to-slate-950 p-5 shadow-[0_10px_24px_rgba(0,0,0,0.35)] transition hover:-translate-y-1 hover:border-violet-200/50 hover:shadow-[0_16px_34px_rgba(0,0,0,0.45)]">
+          <p class="font-semibold text-violet-100">Avatares personalizables</p>
+          <p class="mt-1 text-sm text-slate-400">Representación visual rápida para hojas, campañas y perfiles.</p>
+        </div>
+        <div class="group rounded-xl border border-amber-300/30 bg-gradient-to-b from-slate-900 to-slate-950 p-5 shadow-[0_10px_24px_rgba(0,0,0,0.35)] transition hover:-translate-y-1 hover:border-amber-200/50 hover:shadow-[0_16px_34px_rgba(0,0,0,0.45)]">
+          <p class="font-semibold text-amber-100">Exportación (texto/JSON/PDF)</p>
+          <p class="mt-1 text-sm text-slate-400">Llévate tu personaje al formato que necesite tu mesa o app.</p>
+        </div>
+        <div class="group rounded-xl border border-sky-300/30 bg-gradient-to-b from-slate-900 to-slate-950 p-5 shadow-[0_10px_24px_rgba(0,0,0,0.35)] transition hover:-translate-y-1 hover:border-sky-200/50 hover:shadow-[0_16px_34px_rgba(0,0,0,0.45)]">
+          <p class="font-semibold text-sky-100">Compartir por link</p>
+          <p class="mt-1 text-sm text-slate-400">Publica builds en segundos y colabora con tu grupo.</p>
+        </div>
+      </div>
+  </div>
+
+  <section id="generador" class="bg-stone-50 flex flex-col md:flex-row">
+    <div class="mx-auto px-6 py-16 flex flex-col gap-10 md:flex-row md:items-start">
+        <form action="" class="w-full md:w-full rounded-2xl border-2 border-amber-900/40 bg-gradient-to-b from-[#2b1b10] via-[#1b1410] to-[#120d0b] p-6 shadow-[0_20px_60px_rgba(0,0,0,0.45)] space-y-5 text-amber-100">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xl font-bold tracking-wide text-amber-200">Forja tu personaje</h3>
+            <span class="text-xs uppercase tracking-[0.2em] text-amber-300/70">RPG Forge</span>
+          </div>
+          <div class="h-px w-full bg-gradient-to-r from-transparent via-amber-500/40 to-transparent"></div>
+          <label class="block text-sm font-semibold text-amber-200" for="clase">Clase:</label>
+          <select class="w-full rounded-md border border-amber-800/50 bg-[#120d0b] px-3 py-2 text-amber-100 focus:outline-none focus:ring-2 focus:ring-amber-500/50" name="clase" id="clase">
+            <option value="guerrero">Guerrero</option>
+            <option value="explorador">Explorador</option>
+            <option value="mago">Mago</option>
+            <option value="druida">Druida</option>
+          </select>
+          
+          <label class="block text-sm font-semibold text-amber-200" for="trasfondo">Trasfondo:</label>
+          <select class="w-full rounded-md border border-amber-800/50 bg-[#120d0b] px-3 py-2 text-amber-100 focus:outline-none focus:ring-2 focus:ring-amber-500/50" name="trasfondo" id="trasfondo">
+            <option value="mercenario">Mercenario</option>
+            <option value="nomada">Nómada</option>
+            <option value="erudito">Erudito</option>
+            <option value="huerfano">Huérfano</option>
+          </select>
+          <div class="space-y-2">
+            <p class="text-sm font-semibold text-amber-200">Modo:</p>
+            <label class="flex items-center gap-2 text-amber-100">
+              <input class="h-4 w-4 accent-amber-500" type="radio" name="modo" value="retro">
+              Modo retro
+            </label>
+            <label class="flex items-center gap-2 text-amber-100">
+              <input class="h-4 w-4 accent-amber-500" type="radio" name="modo" value="caotico">
+              Modo caótico
+            </label>
+          </div>
+          <label class="block text-sm font-semibold text-amber-200" for="loot">
+            Rareza del equipo inicial:
+            <input class="mt-2 w-full accent-amber-500" type="range" id="loot" name="loot" min="1" max="10" value="1">
+          </label>
+          <button class="btn btn-amber w-full" type="submit">Generar</button>
+        </form>
+    </div>
+    <div class="md:w-1/2 rounded-xl border border-stone-200 bg-white p-6 shadow-sm space-y-4">
+        <div class="flex items-center justify-between">
+          <h3 class="text-lg font-semibold text-slate-900">Personajes generados</h3>
+          <span class="text-xs uppercase tracking-[0.2em] text-slate-500">Preview</span>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <card class="flex flex-col rounded-lg border border-stone-200 bg-stone-50 p-4">
+            <h4 class="text-sm font-bold text-slate-900">Aldren el Errante</h4>
+            <p class="text-xs text-slate-500">Clase: Explorador</p>
+            <p class="text-xs text-slate-500">Trasfondo: Nómada</p>
+            <p class="text-xs text-slate-500">Modo: Retro</p>
+            <p class="text-xs text-slate-500">Rareza equipo: 3/10</p>
+            <img class="mt-auto pt-3 h-44 w-full rounded-md bg-stone-200/70 object-contain p-1 shadow-sm" src="css/assets/explorer1.png" alt="Aldren el Errante">
+          </card>
+          <card class="flex flex-col rounded-lg border border-stone-200 bg-stone-50 p-4">
+            <h4 class="text-sm font-bold text-slate-900">Maelis del Velo</h4>
+            <p class="text-xs text-slate-500">Clase: Mago</p>
+            <p class="text-xs text-slate-500">Trasfondo: Erudito</p>
+            <p class="text-xs text-slate-500">Modo: Caótico</p>
+            <p class="text-xs text-slate-500">Rareza equipo: 7/10</p>
+            <img class="mt-auto pt-3 h-44 w-full rounded-md bg-stone-200/70 object-contain p-1 shadow-sm" src="css/assets/mage1.png" alt="Maelis del Velo">
+          </card>
+          <card class="flex flex-col rounded-lg border border-stone-200 bg-stone-50 p-4">
+            <h4 class="text-sm font-bold text-slate-900">Bruna Rompehierros</h4>
+            <p class="text-xs text-slate-500">Clase: Guerrero</p>
+            <p class="text-xs text-slate-500">Trasfondo: Mercenario</p>
+            <p class="text-xs text-slate-500">Modo: Retro</p>
+            <p class="text-xs text-slate-500">Rareza equipo: 5/10</p>
+            <img class="mt-auto pt-3 h-44 w-full rounded-md bg-stone-200/70 object-contain p-1 shadow-sm" src="css/assets/warrior.png" alt="Bruna Rompehierros">
+          </card>
+          <card class="flex flex-col rounded-lg border border-stone-200 bg-stone-50 p-4">
+            <h4 class="text-sm font-bold text-slate-900">Lira Hoja Sombría</h4>
+            <p class="text-xs text-slate-500">Clase: Druida</p>
+            <p class="text-xs text-slate-500">Trasfondo: Huérfano</p>
+            <p class="text-xs text-slate-500">Modo: Caótico</p>
+            <p class="text-xs text-slate-500">Rareza equipo: 2/10</p>
+            <img class="mt-auto pt-3 h-44 w-full rounded-md bg-stone-200/70 object-contain p-1 shadow-sm" src="css/assets/PZO1121-ElfDruid.webp" alt="Lira Hoja Sombría">
+          </card>
+        </div>
+    </div>
+  </section>
+  
+  <section class="bg-slate-900 text-slate-100">
+      <div class="mx-auto max-w-6xl px-6 py-16 grid gap-6 md:grid-cols-2">
+        <div class="rounded-xl border border-amber-300/30 bg-gradient-to-b from-slate-800/80 to-slate-900 p-6 shadow-[0_12px_28px_rgba(0,0,0,0.35)]">
+          <p class="text-amber-100 text-lg leading-relaxed italic">"En menos de un minuto ya tenía un guerrero completo para iniciar la campaña. Lo mejor: el trasfondo salió perfecto para mi party."</p>
+          <p class="mt-4 text-sm uppercase tracking-[0.18em] text-amber-300/70">Mesa de Valdoria</p>
+        </div>
+        <div class="rounded-xl border border-sky-300/30 bg-gradient-to-b from-slate-800/80 to-slate-900 p-6 shadow-[0_12px_28px_rgba(0,0,0,0.35)]">
+          <p class="text-sky-100 text-lg leading-relaxed italic">"Usamos RPG Forge para one-shots y nos ahorra toda la preparación inicial. Genera personajes consistentes y listos para jugar."</p>
+          <p class="mt-4 text-sm uppercase tracking-[0.18em] text-sky-300/70">Crónicas de Arkan</p>
+        </div>
+      </div>
+  </section>
+
+  <section id="faq" class="bg-stone-100 text-slate-900">
+      <div class="mx-auto max-w-4xl px-6 py-16">
+        <h2 class="text-3xl font-bold text-slate-900">Preguntas frecuentes</h2>
+        <p class="mt-2 text-sm text-slate-600">Respuestas rápidas sobre cómo funciona RPG Forge.</p>
+        <div class="mt-8 space-y-4">
+          <article class="rounded-lg border border-stone-200 bg-white p-5 shadow-sm">
+            <h3 class="font-semibold text-slate-900">¿Es gratis?</h3>
+            <p class="mt-2 text-sm text-slate-600">Sí. Puedes generar personajes sin costo y sin crear una cuenta.</p>
+          </article>
+          <article class="rounded-lg border border-stone-200 bg-white p-5 shadow-sm">
+            <h3 class="font-semibold text-slate-900">¿Cómo calcula stats?</h3>
+            <p class="mt-2 text-sm text-slate-600">El sistema usa una base por clase y aplica variaciones según el modo elegido: retro o caótico.</p>
+          </article>
+          <article class="rounded-lg border border-stone-200 bg-white p-5 shadow-sm">
+            <h3 class="font-semibold text-slate-900">¿Puedo exportar?</h3>
+            <p class="mt-2 text-sm text-slate-600">Sí. Puedes exportar en texto, JSON o PDF para usarlo en mesa o compartirlo.</p>
+          </article>
+          <article class="rounded-lg border border-stone-200 bg-white p-5 shadow-sm">
+            <h3 class="font-semibold text-slate-900">¿Funciona en móvil?</h3>
+            <p class="mt-2 text-sm text-slate-600">Sí. La interfaz está adaptada para teléfonos y tablets.</p>
+          </article>
+          <article class="rounded-lg border border-stone-200 bg-white p-5 shadow-sm">
+            <h3 class="font-semibold text-slate-900">¿Puedo personalizar clases?</h3>
+            <p class="mt-2 text-sm text-slate-600">Sí. Puedes partir de una clase base y ajustar estilo, trasfondo y nivel de rareza del equipo.</p>
+          </article>
+        </div>
+      </div>
+  </section>
+
+  <section class="bg-amber-50 text-slate-900">
+    <div class="mx-auto max-w-4xl px-6 py-16 text-center space-y-4">
+      <h3 class="text-2xl md:text-3xl font-bold">¿Listo para tu próxima campaña?</h3>
+      <button class="btn btn-blue">Generar mi personaje</button>
+      <p class="text-sm text-slate-600">Sin registro - Gratis - 10 segundos</p>
+    </div>
+  </section>
+  <footer class="bg-slate-950 text-slate-300 border-t border-slate-800/80">
+      <div class="mx-auto max-w-6xl px-6 py-10 grid gap-8 md:grid-cols-3">
+        <div>
+          <p class="text-lg font-bold text-amber-200">RPG Forge</p>
+          <p class="mt-2 text-sm text-slate-400">Generador rápido de personajes para campañas y one-shots.</p>
+        </div>
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.14em] text-slate-400">Navegación</p>
+          <div class="mt-3 flex flex-col gap-2 text-sm">
+            <a class="hover:text-amber-200" href="#inicio">Inicio</a>
+            <a class="hover:text-amber-200" href="#generador">Generador</a>
+            <a class="hover:text-amber-200" href="#faq">FAQ</a>
+          </div>
+        </div>
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.14em] text-slate-400">Contacto</p>
+          <div class="mt-3 flex flex-col gap-2 text-sm">
+            <a class="hover:text-amber-200" href="https://github.com/Devnielote" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Devnielote">@Devnielote</a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-slate-800/70">
+        <div class="mx-auto max-w-6xl px-6 py-4 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500">
+          <span>© 2026 RPG Forge. Todos los derechos reservados.</span>
+          <span>Hecho con cafe y dados.</span>
+        </div>
+      </div>
+  </footer>
+</body>
+</html>
