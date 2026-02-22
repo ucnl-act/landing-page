@@ -1,0 +1,30 @@
+{
+  "name": "landing-page",
+  "version": "1.0.0",
+  "description": "Proyecto landing page UCNL DW ACT2 6°Tetramestre",
+  "keywords": [
+    "javascript",
+    "html",
+    "css",
+    "npm"
+  ],
+  "homepage": "https://github.com/ucnl-act/landing-page#readme",
+  "bugs": {
+    "url": "https://github.com/ucnl-act/landing-page/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ucnl-act/landing-page.git"
+  },
+  "license": "ISC",
+  "author": "Daniel Flores",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.0",
+    "tailwindcss": "^4.2.0"
+  }
+}
