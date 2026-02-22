@@ -1,0 +1,104 @@
+/* =========================
+   BASIC RESET
+========================= */
+
+/* Box sizing más predecible */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Altura base */
+html,
+body {
+  height: 100%;
+}
+
+/* Tipografía base */
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Imágenes y medios responsivos */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Formularios heredan fuente */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Quitar estilos por defecto en botones */
+button {
+  cursor: pointer;
+}
+
+/* Quitar estilos en listas */
+ul,
+ol {
+  list-style: none;
+}
+
+/* Quitar subrayado en enlaces */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Evitar desbordamientos en textos largos */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+/* =========================
+   HERO BACKGROUND
+========================= */
+.hero-bg {
+  background-image: url("./assets/dnd-hero.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+@supports (
+  background-image: image-set(
+      url("./assets/dnd-hero.jpg") 1x,
+      url("./assets/dungeons-and-dragons.webp") 2x
+    )
+) {
+  .hero-bg {
+    background-image: image-set(
+      url("./assets/dnd-hero.jpg") 1x,
+      url("./assets/dungeons-and-dragons.webp") 2x
+    );
+  }
+}
+
+.hero-noise {
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.2) 0.6px,
+    transparent 0.6px
+  );
+  background-size: 3px 3px;
+  opacity: 0.08;
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+}
